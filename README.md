@@ -68,6 +68,7 @@ A curated list of awesome magic the gathering resources
 - [MoxMythic](https://moxmythic.com) - Card catalog & collection tracker with a browser-based card scanner, finish-aware price history, and a comprehensive artist/illustrator archive.
 - [Binderlyst](https://binderlyst.github.io/) - Free Android app that scans MTG cards in rapid batches and tracks your collection, with folders, condition grades, prices, decks, want lists and set completion.
 - [MTG Full Art Lands](https://mtgfullartlands.com) - A catalog of full-art lands, organized like a collector's art book. 
+- [SortR](https://github.com/OutMyFocus/SortR) - Open-source card scanner, CAD price tracker and collection manager; also drives a Raspberry Pi card-sorting machine.
 
 ### Sealed Product Value
 
