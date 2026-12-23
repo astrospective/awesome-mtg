@@ -68,6 +68,7 @@ A curated list of awesome magic the gathering resources
 - [MoxMythic](https://moxmythic.com) - Card catalog & collection tracker with a browser-based card scanner, finish-aware price history, and a comprehensive artist/illustrator archive.
 - [Binderlyst](https://binderlyst.github.io/) - Free Android app that scans MTG cards in rapid batches and tracks your collection, with folders, condition grades, prices, decks, want lists and set completion.
 - [MTG Full Art Lands](https://mtgfullartlands.com) - A catalog of full-art lands, organized like a collector's art book. 
+- [Card Intel: Price My Cards](https://app.card-intel.com/price-my-cards) - Paste a card list or an export file (ManaBox, Moxfield, Archidekt, Dragon Shield) and see which cards are worth selling one by one. Free, no account.
 
 ### Sealed Product Value
 
