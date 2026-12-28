@@ -78,6 +78,7 @@ A curated list of awesome magic the gathering resources
 ### Deck Search
 - [MTG Goldfish](https://www.mtggoldfish.com)
 - [MTG Top 8](http://mtgtop8.com)
+- [MTG Deck With](https://mtg.deck-with.com) - Pick one or more cards and see the competitive tournament decklists that play them.
 
 ### Playmats
 - [Inked](https://www.inkedgaming.com) Get a custom playmat, sleeves, or bag. Really nice prints.
