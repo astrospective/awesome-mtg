@@ -72,7 +72,7 @@ A curated list of awesome magic the gathering resources
 ### Sealed Product Value
 
 [Worth Ripping](https://worthripping.com/) - Compares MTG booster box prices with modeled pull value after selling costs; supports 22 TCGs.
-
+[MTG Corner](https://mtgcorner.com) - Compares sealed product prices across Card Kingdom, TCGplayer, Mana Pool, eBay and Amazon, with price history. Free, no account needed.
 
 
 ### Deck Search
