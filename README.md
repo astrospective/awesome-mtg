@@ -73,6 +73,8 @@ A curated list of awesome magic the gathering resources
 
 [Worth Ripping](https://worthripping.com/) - Compares MTG booster box prices with modeled pull value after selling costs; supports 22 TCGs.
 
+[Simmander](https://simmander.app) - Compares in-stock prices for sealed Magic products (booster boxes, bundles, Commander decks) at USA stores, with price charts and the expected value of booster boxes.
+
 
 
 ### Deck Search
