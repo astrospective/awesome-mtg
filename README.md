@@ -47,6 +47,7 @@ A curated list of awesome magic the gathering resources
 - [Deckstats](http://deckstats.net)
 - [Decked Builder](http://www.deckedbuilder.com)
 - [Archidekt](https://archidekt.com)
+- [MTG Agents](https://mtg-agents.com) - Agentic AI tool for deck building, collection tracking and rules questions. Import a deck or describe your strategy, and build in 12 formats or from only the cards you own. Grounded in daily Scryfall data and the Comprehensive Rules.
 - [ScrollVault Mana Base Calculator](https://scrollvault.net/tools/manabase/) - Optimal land count calculator using Frank Karsten's hypergeometric probability formulas. Supports Standard, Modern, Pioneer, Legacy, and Commander.
 - [Fetch](https://www.fetch-mtg.com) - Know which Commander deck contains any card. Cross-deck search, version diffs, and shopping lists.
 - [Grim.Cards](https://grim.cards) - Upload and test your deck against key meta decks. Built on the Forge Engine, plus additional logic and reporting.
